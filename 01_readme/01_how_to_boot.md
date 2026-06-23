@@ -94,7 +94,7 @@ flowchart TD
     UB --> USB3[USB 3.0 ကနေ load]
     UB --> SATA[SATA ကနေ load]
 
-    BR -.x.-> NVME
+    BR -.->|တိုက်ရိုက် မရ ❌| NVME
 ```
 
 > အပေါ်က ပုံတွင် BootROM က NVMe ကို တိုက်ရိုက် မချိတ်နိုင်ပေမယ့်
